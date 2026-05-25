@@ -1,0 +1,13 @@
+group                                 pass   fail   forget   interf   misc   total
+----------------------------------------------------------------------------------
+change_case                            114     20        3        2      6     145
+combination                             52     37       11        9      3     112
+detectable_content                      32     44        2        8      4      90
+detectable_format                      138     66       13       13      6     236
+keywords                               194     54       10        8      8     274
+language                                45      2        0        0      1      48
+length_constraints                      81    109       10       15      4     219
+punctuation                             96      8        3        0      3     110
+startend                                19     71        7       14     10     121
+----------------------------------------------------------------------------------
+TOTAL                                  771    411       59       69     45    1355

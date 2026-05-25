@@ -1,0 +1,59 @@
+=== turn 0 ===
+  tokens per conversation:
+    mean=80.3  std=21.8  min=48  max=395
+    25th=67  50th=76  75th=90  99th=131
+  sae unique features per conv:
+    mean=1791.4  std=246.2  min=1356  max=4339
+  sae feature frequency across 909 conversations:
+    active in >1%  of convs: 11430
+    active in >10% of convs: 2900
+    active in >50% of convs: 1191
+    top-5 most frequent features: [(48, 909), (46, 909), (53, 909), (102, 909), (20, 909)]
+  sae active magnitude (raw):
+    mean=2.4042  std=6.9855  median=1.2801  max=138.0387
+  sae magnitude after preprocessing (top_pct=0.1):
+    mean=0.0416  25th=0.0110  75th=0.0608  99th=0.4370
+    non-zero per conv: mean=178.7  std=24.6
+  dense mean magnitude (pooled):    mean=0.0915  std=0.0042
+  dense l2 norm (pooled):           mean=15.3980  std=0.6777
+  dense per-dim variance:           mean=0.004710  std=0.026308  max=1.052456
+
+=== turn 1 ===
+  tokens per conversation:
+    mean=23.2  std=8.5  min=14  max=148
+    25th=19  50th=24  75th=26  99th=44
+  sae unique features per conv:
+    mean=577.0  std=136.6  min=345  max=1869
+  sae feature frequency across 909 conversations:
+    active in >1%  of convs: 4677
+    active in >10% of convs: 1308
+    active in >50% of convs: 265
+    top-5 most frequent features: [(276, 909), (798, 909), (2862, 909), (4283, 909), (3836, 909)]
+  sae active magnitude (raw):
+    mean=1.8139  std=1.4319  median=1.4075  max=16.6781
+  sae magnitude after preprocessing (top_pct=0.1):
+    mean=0.0670  25th=0.0280  75th=0.0583  99th=0.6783
+    non-zero per conv: mean=57.2  std=13.7
+  dense mean magnitude (pooled):    mean=0.1345  std=0.0080
+  dense l2 norm (pooled):           mean=18.0426  std=1.1897
+  dense per-dim variance:           mean=0.012454  std=0.033680  max=1.953126
+
+=== turn 2 ===
+  tokens per conversation:
+    mean=25.5  std=28.6  min=14  max=261
+    25th=18  50th=20  75th=26  99th=261
+  sae unique features per conv:
+    mean=569.0  std=262.5  min=342  max=2704
+  sae feature frequency across 909 conversations:
+    active in >1%  of convs: 5213
+    active in >10% of convs: 1237
+    active in >50% of convs: 258
+    top-5 most frequent features: [(276, 909), (798, 909), (3836, 909), (4000, 909), (242, 909)]
+  sae active magnitude (raw):
+    mean=1.9113  std=1.4963  median=1.4785  max=16.6935
+  sae magnitude after preprocessing (top_pct=0.1):
+    mean=0.0672  25th=0.0277  75th=0.0605  99th=0.6918
+    non-zero per conv: mean=56.5  std=26.2
+  dense mean magnitude (pooled):    mean=0.1384  std=0.0088
+  dense l2 norm (pooled):           mean=18.7466  std=1.0070
+  dense per-dim variance:           mean=0.013856  std=0.040022  max=2.275997

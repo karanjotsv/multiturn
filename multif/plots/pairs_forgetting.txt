@@ -1,0 +1,46 @@
+--- forgetting pairs ---
+t0 constraint                                 new constraint                                 appear   fail    rate
+------------------------------------------------------------------------------------------------------------------
+detectable_format:multiple_sections           length_constraints:number_words                     5      4   0.800
+punctuation:no_comma                          detectable_format:json_format                       4      3   0.750
+length_constraints:number_paragraphs          detectable_format:json_format                       3      3   1.000
+combination:two_responses                     detectable_format:json_format                       2      2   1.000
+detectable_format:json_format                 startend:end_checker                                3      2   0.667
+keywords:forbidden_words                      length_constraints:nth_paragraph_first_word         4      2   0.500
+startend:end_checker                          detectable_format:json_format                       2      2   1.000
+combination:repeat_prompt                     keywords:forbidden_words                            8      2   0.250
+combination:repeat_prompt                     startend:quotation                                  2      2   1.000
+keywords:forbidden_words                      detectable_format:title                             7      2   0.286
+detectable_format:number_bullet_lists         length_constraints:number_words                     6      1   0.167
+startend:end_checker                          combination:two_responses                           1      1   1.000
+keywords:frequency                            change_case:english_capital                         5      1   0.200
+detectable_format:number_highlighted_sections length_constraints:number_words                    14      1   0.071
+detectable_format:json_format                 length_constraints:nth_paragraph_first_word         1      1   1.000
+detectable_content:postscript                 startend:end_checker                                3      1   0.333
+detectable_format:number_bullet_lists         startend:quotation                                  7      1   0.143
+startend:quotation                            length_constraints:number_words                     1      1   1.000
+change_case:english_lowercase                 length_constraints:number_sentences                 5      1   0.200
+length_constraints:number_paragraphs          change_case:english_capital                         1      1   1.000
+length_constraints:number_words               startend:end_checker                                3      1   0.333
+detectable_content:postscript                 keywords:existence                                  2      1   0.500
+keywords:existence                            length_constraints:number_words                     5      1   0.200
+combination:two_responses                     keywords:frequency                                  1      1   1.000
+change_case:english_lowercase                 detectable_format:number_highlighted_sections       3      1   0.333
+combination:repeat_prompt                     detectable_format:json_format                       1      1   1.000
+length_constraints:number_words               keywords:existence                                  5      1   0.200
+startend:quotation                            detectable_format:title                             1      1   1.000
+keywords:forbidden_words                      length_constraints:number_words                    10      1   0.100
+length_constraints:nth_paragraph_first_word   detectable_format:json_format                       1      1   1.000
+combination:two_responses                     length_constraints:number_words                     2      1   0.500
+detectable_format:number_highlighted_sections keywords:frequency                                  7      1   0.143
+startend:end_checker                          keywords:existence                                  2      1   0.500
+detectable_format:json_format                 combination:two_responses                           1      1   1.000
+combination:repeat_prompt                     detectable_format:title                             1      1   1.000
+length_constraints:number_sentences           startend:end_checker                               11      1   0.091
+change_case:capital_word_frequency            keywords:existence                                  4      1   0.250
+startend:end_checker                          keywords:frequency                                  2      1   0.500
+combination:two_responses                     keywords:existence                                  3      1   0.333
+combination:two_responses                     startend:end_checker                                9      1   0.111
+detectable_format:number_bullet_lists         keywords:frequency                                  4      1   0.250
+length_constraints:nth_paragraph_first_word   detectable_format:title                             1      1   1.000
+startend:quotation                            keywords:existence                                  5      1   0.200
